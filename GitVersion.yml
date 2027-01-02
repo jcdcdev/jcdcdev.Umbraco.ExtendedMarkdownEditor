@@ -3,6 +3,7 @@ workflow: ""
 assembly-versioning-scheme: MajorMinorPatch
 assembly-file-versioning-scheme: MajorMinorPatch
 tag-prefix: "[vV]?"
+next-version: 19.0.0
 tag-pre-release-weight: 60000
 commit-message-incrementing: Enabled
 commit-date-format: "yyyy-MM-dd"
@@ -28,6 +29,7 @@ ignore:
   paths: []
 
 strategies:
+  - ConfiguredNextVersion
   - MergeMessage
   - TaggedCommit
   - Fallback
