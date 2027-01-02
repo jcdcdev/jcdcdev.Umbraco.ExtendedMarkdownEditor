@@ -42,8 +42,6 @@ Replaces `IHtmlEncodedString` with `MarkdownValue` which contains the following 
 > This project takes security and support seriously.
 > Please visit the [Security](https://github.com/jcdcdev/jcdcdev.Umbraco.ExtendedMarkdownEditor?tab=security-ov-file) page for more information.
 
-
-
 ## Contributing
 
 Contributions to this package are most welcome! Please visit the [Contributing](https://github.com/jcdcdev/jcdcdev.Umbraco.ExtendedMarkdownEditor/contribute) page.
